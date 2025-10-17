@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Food World</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>🍽️ Food World</h1>
+    <p>Click on a dish to view the recipe and watch the video</p>
+  </header>
+
+  <section class="gallery">
+    <div class="dish" onclick="openRecipe('spaghetti')">
+      <img src="https://static.fanpage.it/wp-content/uploads/sites/22/2021/06/spaghetti-bolognese.jpg" alt="Spaghetti">
+      <h3>Spaghetti Bolognese</h3>
+    </div>
+    <div class="dish" onclick="openRecipe('pancakes')">
+      <img src="https://eskipaper.com/images/pancakes-1.jpg" alt="Pancakes">
+      <h3>Fluffy Pancakes</h3>
+    </div>
+    <div class="dish" onclick="openRecipe('paneer')">
+      <img src="https://myfoodstory.com/wp-content/uploads/2021/10/Paneer-Butter-Masala-1-2.jpg" alt="Paneer">
+      <h3>Paneer Butter Masala</h3>
+    </div>
+    <div class="dish" onclick="openRecipe('burger')">
+      <img src="https://wallpaperaccess.com/full/2004521.jpg" alt="Burger">
+      <h3>Cheese Burger</h3>
+    </div>
+    <div class="dish" onclick="openRecipe('pizza')">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/d/d3/Supreme_pizza.jpg" alt="Pizza">
+      <h3>Supreme Pizza</h3>
+    </div>
+    <div class="dish" onclick="openRecipe('biryani')">
+      <img src="https://www.thedeliciouscrescent.com/wp-content/uploads/2019/04/Chicken-Biryani-Square.jpg" alt="Biryani">
+      <h3>Chicken Biryani</h3>
+    </div>
+    <div class="dish" onclick="openRecipe('salad')">
+      <img src="https://www.thechunkychef.com/wp-content/uploads/2021/07/Greek-Salad-Recipe-recipe-card.jpg" alt="Salad">
+      <h3>Greek Salad</h3>
+    </div>
+    <div class="dish" onclick="openRecipe('noodles')">
+      <img src="https://desihut.ca/wp-content/uploads/2022/09/Veg-Hakka-Noodles-The-Chutney-Life-4-1.jpeg" alt="Noodles">
+      <h3>Veg Hakka Noodles</h3>
+    </div>
+    <div class="dish" onclick="openRecipe('sandwich')">
+      <img src="https://realfood.tesco.com/media/images/RFO-1400x919-ChickenClubSandwich-0ee77c05-5a77-49ac-a3bd-4d45e3b4dca7-0-1400x919.jpg" alt="Sandwich">
+      <h3>Club Sandwich</h3>
+    </div>
+    <div class="dish" onclick="openRecipe('icecream')">
+      <img src="https://veenaazmanov.com/wp-content/uploads/2017/07/Homemade-Chocolate-Ice-Cream-3.jpg" alt="Ice Cream">
+      <h3>Chocolate Ice Cream</h3>
+    </div>
+  </section>
+
+  <!-- Modal -->
+  <div id="recipeModal" class="modal">
+    <div class="modal-content">
+      <span class="close" onclick="closeModal()">&times;</span>
+      <div id="recipeDetails"></div>
+    </div>
+  </div>
+
+  <footer>© 2025 Food World | All Rights Reserved</footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
